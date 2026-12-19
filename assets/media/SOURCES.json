@@ -1,0 +1,11 @@
+[
+  {
+    "files": ["nasa-supercomputer.mov", "nasa-supercomputer.jpg"],
+    "title": "NCCS Supercomputer B-roll",
+    "source": "https://science.nasa.gov/svs/nccs-video-files/",
+    "creator": "NASA/GSFC; videographers Jamal Smith (HTSI), Chris Smith (HTSI)",
+    "license": "Public domain per NASA SVS FAQ, subject to NASA media usage guidelines; no endorsement implied",
+    "license_url": "https://science.nasa.gov/svs/svs-faq/",
+    "role": "Illustrative computing footage in the editorial design preview, not footage of ChatGPT infrastructure"
+  }
+]

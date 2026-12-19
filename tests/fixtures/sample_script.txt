@@ -1,0 +1,15 @@
+When you type a URL in your browser and press Enter, a fascinating journey begins.
+
+First, your browser needs to find the IP address for that domain name. It sends a DNS query to a resolver, which checks its cache. If the answer isn't cached, the resolver traverses the DNS hierarchy - asking root servers, then TLD servers, then authoritative name servers - until it gets the IP address.
+
+Once the IP is known, your browser establishes a TCP connection to the server. Then it performs a TLS handshake to encrypt the connection. You see the lock icon appear.
+
+Now the browser sends an HTTP GET request. The server processes it and sends back an HTTP response with the HTML content.
+
+The HTML arrives as plain text. Your browser parses it into a DOM tree - the structure of the page. Then CSS styles are applied, transforming the plain structure into a visual layout with colors, spacing, and positioning.
+
+Finally, JavaScript executes. It can modify the DOM, respond to clicks, fetch more data. The page becomes interactive.
+
+All of this happens across a global network of fiber optic cables, routers, and data centers - packets traveling at the speed of light, crossing oceans in milliseconds.
+
+And there it is - the page loads, ready for you to use.

@@ -1,0 +1,6 @@
+# Optional CPU speech enhancement profile for the 8 GB target system.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.6,<3
+torchaudio>=2.6,<3
+torchcodec
+silero-vad>=5,<7

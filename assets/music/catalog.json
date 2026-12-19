@@ -1,0 +1,46 @@
+{
+  "tracks": [
+    {
+      "id": "easy-lemon",
+      "title": "Easy Lemon",
+      "artist": "Kevin MacLeod",
+      "style": "warm_chill",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076",
+      "file": "easy-lemon.mp3",
+      "sha256": "2486b8ecfe4575f9ab31613a2c03c2ee45e6e5280301d05b4dd7237c9e1c2531",
+      "duration": 126.380425,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Easy Lemon\" by Kevin MacLeod. https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200076 Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ Edited, faded and mixed beneath narration."
+    },
+    {
+      "id": "growing-up",
+      "title": "Growing Up",
+      "artist": "Scott Buckley",
+      "style": "soft_piano",
+      "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2018/05/sb_growingup.mp3",
+      "source": "https://www.scottbuckley.com.au/library/growing-up/",
+      "file": "growing-up.mp3",
+      "sha256": "3e2ae6d6eaf813d2a1fcc48c461a9287f4bf23b25af73429425e219a7ea19dd7",
+      "duration": 115.2,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Growing Up\" by Scott Buckley. https://www.scottbuckley.com.au/library/growing-up/ Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ Edited, faded and mixed beneath narration."
+    },
+    {
+      "id": "chill-wave",
+      "title": "Chill Wave",
+      "artist": "Kevin MacLeod",
+      "style": "chill_electronic",
+      "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chill%20Wave.mp3",
+      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048",
+      "file": "chill-wave.mp3",
+      "sha256": "7f07fbf89860959ff527f7b74606146dd0b0de263739989a70ce712c7c361614",
+      "duration": 240.065313,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "\"Chill Wave\" by Kevin MacLeod. https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600048 Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ Edited, faded and mixed beneath narration."
+    }
+  ]
+}

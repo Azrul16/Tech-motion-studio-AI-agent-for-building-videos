@@ -1,0 +1,15 @@
+{
+  "name": "techmotion-local-tools",
+  "private": true,
+  "scripts": {
+    "hyperframes": "hyperframes"
+  },
+  "dependencies": {
+    "@hyperframes/sdk": "0.10.25",
+    "esbuild": "0.28.2",
+    "gsap": "3.14.2",
+    "hyperframes": "0.10.46",
+    "puppeteer-core": "25.19.0",
+    "three": "0.182.0"
+  }
+}

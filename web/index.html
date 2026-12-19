@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMotion Studio V2</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div>
+                <h1>TechMotion Studio V2</h1>
+                <p id="project-location" class="form-hint">Independent V2 workspace</p>
+            </div>
+            <div class="status-indicators">
+                <span id="backend-status" class="status-dot offline" title="Backend"></span>
+                <span id="ollama-status" class="status-dot offline" title="Ollama"></span>
+                <span id="renderer-status" class="status-dot offline" title="Renderer"></span>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="panel" id="create-panel">
+                <h2>Create New Video</h2>
+
+                <form id="project-form" class="form">
+                    <div class="form-group">
+                        <label for="project-name">Project Name</label>
+                        <input type="text" id="project-name" placeholder="My Tech Documentary" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="script-input">Script (English)</label>
+                        <textarea id="script-input" rows="10" placeholder="Paste your script here..."></textarea>
+                        <div class="form-hint">Or upload a file:</div>
+                        <input type="file" id="script-file" accept=".txt,.md,.docx">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="voice-file">Voiceover Audio</label>
+                        <input type="file" id="voice-file" accept="audio/*" required>
+                        <div class="form-hint">WAV, MP3, M4A, AAC, FLAC, OGG</div>
+                        <audio id="voice-preview" controls style="display: none;"></audio>
+                        <div class="form-hint">Playback here is your original recording. Voice isolation and the soundtrack are applied when generating.</div>
+                    </div>
+
+                      <div class="form-group">
+                          <label for="background-media">Your background clips and images (optional)</label>
+                          <input type="file" id="background-media" accept=".mp4,.webm,.mov,.jpg,.jpeg,.png,.webp,.wav,.mp3,.aac,.m4a,.flac,.ogg" multiple>
+                          <div class="form-hint">Add related clips, pictures or a background music track; up to 150 MB each. Each image appears only once per video.</div>
+                          <div class="form-hint" id="asset-library-status">The project's asset library is discovered automatically.</div>
+                      </div>
+                      <div class="form-group">
+                          <label><input type="checkbox" id="auto-media" checked> Find related free images and B-roll</label>
+                          <div class="form-hint">Builds a scene blueprint, searches your assets first, then downloads matching free media and logos with credits. Images, B-roll and animation recipes are reserved once per video.</div>
+                      </div>
+                      <details class="settings-panel">
+                        <summary>Advanced Settings</summary>
+                        <div class="settings-grid">
+                            <div class="form-group">
+                                <label for="orientation">Orientation</label>
+                                <select id="orientation" multiple>
+                                    <option value="landscape" selected>YouTube (16:9, 2560×1440)</option>
+                                    <option value="portrait" selected>Facebook (9:16, 1440×2560)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="quality">Quality</label>
+                                <select id="quality">
+                                    <option value="draft">Draft (720p)</option>
+                                    <option value="final" selected>Final (1440p QHD)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="model">LLM Model</label>
+                                <select id="model">
+                                    <option value="qwen2.5-coder:7b-instruct-q4_K_M" selected>Qwen2.5-Coder 7B (Default)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="whisper-model">Whisper Model</label>
+                                <select id="whisper-model">
+                                    <option value="base" selected>Base (Fast, CPU)</option>
+                                    <option value="small">Small (Better Accuracy)</option>
+                                </select>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="enable-research"> Web research (sends script queries online)</label>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="creative-direction" checked> Local AI creative direction for this script</label>
+                                <div class="form-hint">Extracts subjects and names, then plans scene objects, dates, graphs, camera moves and effects from your script.</div>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="enable-captions" checked> Colorful word-by-word subtitles, synced to speech</label>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="enable-sfx" checked> Transition sound effects</label>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="enable-music" checked> Background music: quiet under speech, louder during pauses</label>
+                            </div>
+                            <div class="form-group">
+                                <label for="music-provider">Background music</label>
+                                <select id="music-provider"><option value="ace_step">ACE-Step 1.5 — new instrumental for this script</option><option value="uploaded">Use my uploaded music</option></select>
+                                <small id="music-status">Checking local ACE-Step availability…</small>
+                                <label for="music-prompt">Music direction (optional)</label>
+                                <input id="music-prompt" type="text" maxlength="400" placeholder="For example: warm piano, soft guitar and a gentle chill groove">
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="enhance-voice" checked> Enhance voice clarity and loudness</label>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label><input type="checkbox" id="noise-cancellation" checked> Isolate voice: reduce traffic, horns and background noise</label>
+                                <small>Neural cleanup and quiet pauses. Sounds overlapping speech may leave some residue.</small>
+                            </div>
+                        </div>
+                    </details>
+
+                    <button type="submit" id="generate-btn" class="btn btn-primary">
+                        <span class="btn-text">Generate Both Videos</span>
+                        <span class="btn-loading" style="display: none;">Generating...</span>
+                    </button>
+                </form>
+            </section>
+
+            <section class="panel" id="progress-panel" style="display: none;">
+                <div class="panel-header">
+                    <h2>Generation Progress</h2>
+                    <button id="back-to-create" class="btn btn-secondary btn-sm">Back</button>
+                </div>
+                <div id="progress-display">
+                    <a id="production-blueprint-link" class="btn btn-secondary btn-sm" target="_blank" rel="noopener" style="display:none">View scene blueprint</a>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <div id="progress-text" class="progress-text">Initializing...</div>
+                    <div id="progress-details" class="progress-details"></div>
+                    <div id="progress-stages" class="progress-stages"></div>
+                </div>
+                <div class="progress-actions">
+                    <button id="cancel-btn" class="btn btn-secondary">Cancel</button>
+                    <button id="retry-btn" class="btn btn-secondary" style="display: none;">Retry</button>
+                </div>
+            </section>
+
+            <section class="panel" id="results-panel" style="display: none;">
+                <div class="panel-header">
+                    <h2>Results</h2>
+                    <button id="back-to-list" class="btn btn-secondary btn-sm">Back to Projects</button>
+                </div>
+                <div id="results-content"></div>
+            </section>
+
+            <section class="panel" id="detail-panel" style="display: none;">
+                <div class="panel-header">
+                    <h2>Project Details</h2>
+                    <button id="back-to-list" class="btn btn-secondary btn-sm">Back to Projects</button>
+                </div>
+                <div id="detail-content"></div>
+            </section>
+        </main>
+
+        <aside class="sidebar" id="history-sidebar">
+            <h3>Project History</h3>
+            <div id="project-list"></div>
+        </aside>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+</body>
+</html>

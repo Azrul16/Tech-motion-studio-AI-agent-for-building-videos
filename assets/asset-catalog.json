@@ -1,0 +1,1507 @@
+{
+  "entries": [
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d01_braun_swiss_orange__01_terminal_cli_lock_16x9.png",
+      "relative": "16x9_widescreen/d01_braun_swiss_orange__01_terminal_cli_lock_16x9.png",
+      "role": "reference",
+      "title": "d01 braun swiss orange  01 terminal cli lock 16x9",
+      "prefix": "d01_braun_swiss_orange",
+      "size": 79077,
+      "mtime_ns": 1793468530000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d01_braun_swiss_orange__02_thread_pipeline_ui_16x9.png",
+      "relative": "16x9_widescreen/d01_braun_swiss_orange__02_thread_pipeline_ui_16x9.png",
+      "role": "reference",
+      "title": "d01 braun swiss orange  02 thread pipeline ui 16x9",
+      "prefix": "d01_braun_swiss_orange",
+      "size": 73573,
+      "mtime_ns": 1793468530000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d01_braun_swiss_orange__03_latency_vernier_scale_16x9.png",
+      "relative": "16x9_widescreen/d01_braun_swiss_orange__03_latency_vernier_scale_16x9.png",
+      "role": "reference",
+      "title": "d01 braun swiss orange  03 latency vernier scale 16x9",
+      "prefix": "d01_braun_swiss_orange",
+      "size": 79097,
+      "mtime_ns": 1793468532000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d02_vercel_blueprint_cobalt__01_git_diff_refactor_16x9.png",
+      "relative": "16x9_widescreen/d02_vercel_blueprint_cobalt__01_git_diff_refactor_16x9.png",
+      "role": "reference",
+      "title": "d02 vercel blueprint cobalt  01 git diff refactor 16x9",
+      "prefix": "d02_vercel_blueprint_cobalt",
+      "size": 63410,
+      "mtime_ns": 1793468534000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d02_vercel_blueprint_cobalt__02_edge_architecture_graph_16x9.png",
+      "relative": "16x9_widescreen/d02_vercel_blueprint_cobalt__02_edge_architecture_graph_16x9.png",
+      "role": "reference",
+      "title": "d02 vercel blueprint cobalt  02 edge architecture graph 16x9",
+      "prefix": "d02_vercel_blueprint_cobalt",
+      "size": 59346,
+      "mtime_ns": 1793468534000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d02_vercel_blueprint_cobalt__03_request_waterfall_trace_16x9.png",
+      "relative": "16x9_widescreen/d02_vercel_blueprint_cobalt__03_request_waterfall_trace_16x9.png",
+      "role": "reference",
+      "title": "d02 vercel blueprint cobalt  03 request waterfall trace 16x9",
+      "prefix": "d02_vercel_blueprint_cobalt",
+      "size": 48461,
+      "mtime_ns": 1793468536000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d03_warm_editorial_paper__01_python_generator_essay_16x9.png",
+      "relative": "16x9_widescreen/d03_warm_editorial_paper__01_python_generator_essay_16x9.png",
+      "role": "reference",
+      "title": "d03 warm editorial paper  01 python generator essay 16x9",
+      "prefix": "d03_warm_editorial_paper",
+      "size": 85300,
+      "mtime_ns": 1793468536000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d03_warm_editorial_paper__02_llm_context_anatomy_16x9.png",
+      "relative": "16x9_widescreen/d03_warm_editorial_paper__02_llm_context_anatomy_16x9.png",
+      "role": "reference",
+      "title": "d03 warm editorial paper  02 llm context anatomy 16x9",
+      "prefix": "d03_warm_editorial_paper",
+      "size": 59883,
+      "mtime_ns": 1793468538000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d03_warm_editorial_paper__03_simplicity_scales_poster_16x9.png",
+      "relative": "16x9_widescreen/d03_warm_editorial_paper__03_simplicity_scales_poster_16x9.png",
+      "role": "reference",
+      "title": "d03 warm editorial paper  03 simplicity scales poster 16x9",
+      "prefix": "d03_warm_editorial_paper",
+      "size": 75617,
+      "mtime_ns": 1793468538000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d04_frosted_ice_glass__01_bento_runtime_specs_16x9.png",
+      "relative": "16x9_widescreen/d04_frosted_ice_glass__01_bento_runtime_specs_16x9.png",
+      "role": "reference",
+      "title": "d04 frosted ice glass  01 bento runtime specs 16x9",
+      "prefix": "d04_frosted_ice_glass",
+      "size": 593275,
+      "mtime_ns": 1793468540000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d04_frosted_ice_glass__02_paged_attention_matrix_16x9.png",
+      "relative": "16x9_widescreen/d04_frosted_ice_glass__02_paged_attention_matrix_16x9.png",
+      "role": "reference",
+      "title": "d04 frosted ice glass  02 paged attention matrix 16x9",
+      "prefix": "d04_frosted_ice_glass",
+      "size": 579944,
+      "mtime_ns": 1793468542000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d04_frosted_ice_glass__03_inference_comparison_bars_16x9.png",
+      "relative": "16x9_widescreen/d04_frosted_ice_glass__03_inference_comparison_bars_16x9.png",
+      "role": "reference",
+      "title": "d04 frosted ice glass  03 inference comparison bars 16x9",
+      "prefix": "d04_frosted_ice_glass",
+      "size": 580325,
+      "mtime_ns": 1793468542000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d05_neo_brutalist_zine__01_guard_clauses_split_16x9.png",
+      "relative": "16x9_widescreen/d05_neo_brutalist_zine__01_guard_clauses_split_16x9.png",
+      "role": "reference",
+      "title": "d05 neo brutalist zine  01 guard clauses split 16x9",
+      "prefix": "d05_neo_brutalist_zine",
+      "size": 32157,
+      "mtime_ns": 1793468544000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d05_neo_brutalist_zine__02_big_o_complexity_grid_16x9.png",
+      "relative": "16x9_widescreen/d05_neo_brutalist_zine__02_big_o_complexity_grid_16x9.png",
+      "role": "reference",
+      "title": "d05 neo brutalist zine  02 big o complexity grid 16x9",
+      "prefix": "d05_neo_brutalist_zine",
+      "size": 26999,
+      "mtime_ns": 1793468544000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d05_neo_brutalist_zine__03_ship_fast_stamp_16x9.png",
+      "relative": "16x9_widescreen/d05_neo_brutalist_zine__03_ship_fast_stamp_16x9.png",
+      "role": "reference",
+      "title": "d05 neo brutalist zine  03 ship fast stamp 16x9",
+      "prefix": "d05_neo_brutalist_zine",
+      "size": 24455,
+      "mtime_ns": 1793468546000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d06_cad_cyanotype_light__01_stack_vs_heap_memory_16x9.png",
+      "relative": "16x9_widescreen/d06_cad_cyanotype_light__01_stack_vs_heap_memory_16x9.png",
+      "role": "reference",
+      "title": "d06 cad cyanotype light  01 stack vs heap memory 16x9",
+      "prefix": "d06_cad_cyanotype_light",
+      "size": 84775,
+      "mtime_ns": 1793468546000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d06_cad_cyanotype_light__02_docker_multistage_cutaway_16x9.png",
+      "relative": "16x9_widescreen/d06_cad_cyanotype_light__02_docker_multistage_cutaway_16x9.png",
+      "role": "reference",
+      "title": "d06 cad cyanotype light  02 docker multistage cutaway 16x9",
+      "prefix": "d06_cad_cyanotype_light",
+      "size": 88630,
+      "mtime_ns": 1793468548000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d06_cad_cyanotype_light__03_git_rebase_dag_16x9.png",
+      "relative": "16x9_widescreen/d06_cad_cyanotype_light__03_git_rebase_dag_16x9.png",
+      "role": "reference",
+      "title": "d06 cad cyanotype light  03 git rebase dag 16x9",
+      "prefix": "d06_cad_cyanotype_light",
+      "size": 85963,
+      "mtime_ns": 1793468548000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d07_emerald_quant_telemetry__01_token_cost_drop_curve_16x9.png",
+      "relative": "16x9_widescreen/d07_emerald_quant_telemetry__01_token_cost_drop_curve_16x9.png",
+      "role": "reference",
+      "title": "d07 emerald quant telemetry  01 token cost drop curve 16x9",
+      "prefix": "d07_emerald_quant_telemetry",
+      "size": 66009,
+      "mtime_ns": 1793468550000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d07_emerald_quant_telemetry__02_postgres_index_explain_16x9.png",
+      "relative": "16x9_widescreen/d07_emerald_quant_telemetry__02_postgres_index_explain_16x9.png",
+      "role": "reference",
+      "title": "d07 emerald quant telemetry  02 postgres index explain 16x9",
+      "prefix": "d07_emerald_quant_telemetry",
+      "size": 71898,
+      "mtime_ns": 1793468550000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d07_emerald_quant_telemetry__03_bundle_size_telemetry_16x9.png",
+      "relative": "16x9_widescreen/d07_emerald_quant_telemetry__03_bundle_size_telemetry_16x9.png",
+      "role": "reference",
+      "title": "d07 emerald quant telemetry  03 bundle size telemetry 16x9",
+      "prefix": "d07_emerald_quant_telemetry",
+      "size": 52672,
+      "mtime_ns": 1793468552000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d08_swiss_kinetic_limestone__01_kent_beck_poster_16x9.png",
+      "relative": "16x9_widescreen/d08_swiss_kinetic_limestone__01_kent_beck_poster_16x9.png",
+      "role": "reference",
+      "title": "d08 swiss kinetic limestone  01 kent beck poster 16x9",
+      "prefix": "d08_swiss_kinetic_limestone",
+      "size": 41835,
+      "mtime_ns": 1793468552000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d08_swiss_kinetic_limestone__02_compiler_3col_grid_16x9.png",
+      "relative": "16x9_widescreen/d08_swiss_kinetic_limestone__02_compiler_3col_grid_16x9.png",
+      "role": "reference",
+      "title": "d08 swiss kinetic limestone  02 compiler 3col grid 16x9",
+      "prefix": "d08_swiss_kinetic_limestone",
+      "size": 19959,
+      "mtime_ns": 1793468554000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_16x9.png",
+      "relative": "16x9_widescreen/d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_16x9.png",
+      "role": "reference",
+      "title": "d08 swiss kinetic limestone  03 rest vs grpc split 16x9",
+      "prefix": "d08_swiss_kinetic_limestone",
+      "size": 21044,
+      "mtime_ns": 1793468556000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d09_macos_ide_indigo__01_code_dimming_spotlight_16x9.png",
+      "relative": "16x9_widescreen/d09_macos_ide_indigo__01_code_dimming_spotlight_16x9.png",
+      "role": "reference",
+      "title": "d09 macos ide indigo  01 code dimming spotlight 16x9",
+      "prefix": "d09_macos_ide_indigo",
+      "size": 63565,
+      "mtime_ns": 1793468556000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d09_macos_ide_indigo__02_ai_agent_tool_loop_16x9.png",
+      "relative": "16x9_widescreen/d09_macos_ide_indigo__02_ai_agent_tool_loop_16x9.png",
+      "role": "reference",
+      "title": "d09 macos ide indigo  02 ai agent tool loop 16x9",
+      "prefix": "d09_macos_ide_indigo",
+      "size": 30743,
+      "mtime_ns": 1793468558000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d09_macos_ide_indigo__03_project_folder_tree_16x9.png",
+      "relative": "16x9_widescreen/d09_macos_ide_indigo__03_project_folder_tree_16x9.png",
+      "role": "reference",
+      "title": "d09 macos ide indigo  03 project folder tree 16x9",
+      "prefix": "d09_macos_ide_indigo",
+      "size": 42207,
+      "mtime_ns": 1793468558000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__01_ceramic_keycap_matrix_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__01_ceramic_keycap_matrix_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  01 ceramic keycap matrix 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 456396,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__02_optical_compiler_stack_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__02_optical_compiler_stack_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  02 optical compiler stack 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 448772,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__03_braun_bento_materials_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__03_braun_bento_materials_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  03 braun bento materials 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 490890,
+      "mtime_ns": 1793467262000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__04_cobalt_glass_topology_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__04_cobalt_glass_topology_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  04 cobalt glass topology 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 348570,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__05_emerald_vernier_caliper_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__05_emerald_vernier_caliper_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  05 emerald vernier caliper 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 591811,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__06_cad_wireframe_core_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__06_cad_wireframe_core_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  06 cad wireframe core 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 528216,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__07_white_gpu_worker_blades_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__07_white_gpu_worker_blades_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  07 white gpu worker blades 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 432968,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__08_mechanical_split_flap_200ok_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__08_mechanical_split_flap_200ok_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  08 mechanical split flap 200ok 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 377303,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__09_swiss_memory_monoliths_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__09_swiss_memory_monoliths_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  09 swiss memory monoliths 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 360321,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\16x9_widescreen\\d10_tactile_3d__10_white_pcb_async_bus_16x9.jpg",
+      "relative": "16x9_widescreen/d10_tactile_3d__10_white_pcb_async_bus_16x9.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  10 white pcb async bus 16x9",
+      "prefix": "d10_tactile_3d",
+      "size": 444661,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d01_braun_swiss_orange__01_terminal_cli_lock_9x16.png",
+      "relative": "9x16_vertical/d01_braun_swiss_orange__01_terminal_cli_lock_9x16.png",
+      "role": "reference",
+      "title": "d01 braun swiss orange  01 terminal cli lock 9x16",
+      "prefix": "d01_braun_swiss_orange",
+      "size": 80624,
+      "mtime_ns": 1793468528000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d01_braun_swiss_orange__02_thread_pipeline_ui_9x16.png",
+      "relative": "9x16_vertical/d01_braun_swiss_orange__02_thread_pipeline_ui_9x16.png",
+      "role": "reference",
+      "title": "d01 braun swiss orange  02 thread pipeline ui 9x16",
+      "prefix": "d01_braun_swiss_orange",
+      "size": 74843,
+      "mtime_ns": 1793468530000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d01_braun_swiss_orange__03_latency_vernier_scale_9x16.png",
+      "relative": "9x16_vertical/d01_braun_swiss_orange__03_latency_vernier_scale_9x16.png",
+      "role": "reference",
+      "title": "d01 braun swiss orange  03 latency vernier scale 9x16",
+      "prefix": "d01_braun_swiss_orange",
+      "size": 80702,
+      "mtime_ns": 1793468532000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d02_vercel_blueprint_cobalt__01_git_diff_refactor_9x16.png",
+      "relative": "9x16_vertical/d02_vercel_blueprint_cobalt__01_git_diff_refactor_9x16.png",
+      "role": "reference",
+      "title": "d02 vercel blueprint cobalt  01 git diff refactor 9x16",
+      "prefix": "d02_vercel_blueprint_cobalt",
+      "size": 63211,
+      "mtime_ns": 1793468532000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d02_vercel_blueprint_cobalt__02_edge_architecture_graph_9x16.png",
+      "relative": "9x16_vertical/d02_vercel_blueprint_cobalt__02_edge_architecture_graph_9x16.png",
+      "role": "reference",
+      "title": "d02 vercel blueprint cobalt  02 edge architecture graph 9x16",
+      "prefix": "d02_vercel_blueprint_cobalt",
+      "size": 59072,
+      "mtime_ns": 1793468534000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d02_vercel_blueprint_cobalt__03_request_waterfall_trace_9x16.png",
+      "relative": "9x16_vertical/d02_vercel_blueprint_cobalt__03_request_waterfall_trace_9x16.png",
+      "role": "reference",
+      "title": "d02 vercel blueprint cobalt  03 request waterfall trace 9x16",
+      "prefix": "d02_vercel_blueprint_cobalt",
+      "size": 48849,
+      "mtime_ns": 1793468534000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d03_warm_editorial_paper__01_python_generator_essay_9x16.png",
+      "relative": "9x16_vertical/d03_warm_editorial_paper__01_python_generator_essay_9x16.png",
+      "role": "reference",
+      "title": "d03 warm editorial paper  01 python generator essay 9x16",
+      "prefix": "d03_warm_editorial_paper",
+      "size": 85555,
+      "mtime_ns": 1793468536000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d03_warm_editorial_paper__02_llm_context_anatomy_9x16.png",
+      "relative": "9x16_vertical/d03_warm_editorial_paper__02_llm_context_anatomy_9x16.png",
+      "role": "reference",
+      "title": "d03 warm editorial paper  02 llm context anatomy 9x16",
+      "prefix": "d03_warm_editorial_paper",
+      "size": 60763,
+      "mtime_ns": 1793468536000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d03_warm_editorial_paper__03_simplicity_scales_poster_9x16.png",
+      "relative": "9x16_vertical/d03_warm_editorial_paper__03_simplicity_scales_poster_9x16.png",
+      "role": "reference",
+      "title": "d03 warm editorial paper  03 simplicity scales poster 9x16",
+      "prefix": "d03_warm_editorial_paper",
+      "size": 78050,
+      "mtime_ns": 1793468538000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d04_frosted_ice_glass__01_bento_runtime_specs_9x16.png",
+      "relative": "9x16_vertical/d04_frosted_ice_glass__01_bento_runtime_specs_9x16.png",
+      "role": "reference",
+      "title": "d04 frosted ice glass  01 bento runtime specs 9x16",
+      "prefix": "d04_frosted_ice_glass",
+      "size": 454623,
+      "mtime_ns": 1793468540000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d04_frosted_ice_glass__02_paged_attention_matrix_9x16.png",
+      "relative": "9x16_vertical/d04_frosted_ice_glass__02_paged_attention_matrix_9x16.png",
+      "role": "reference",
+      "title": "d04 frosted ice glass  02 paged attention matrix 9x16",
+      "prefix": "d04_frosted_ice_glass",
+      "size": 444408,
+      "mtime_ns": 1793468540000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d04_frosted_ice_glass__03_inference_comparison_bars_9x16.png",
+      "relative": "9x16_vertical/d04_frosted_ice_glass__03_inference_comparison_bars_9x16.png",
+      "role": "reference",
+      "title": "d04 frosted ice glass  03 inference comparison bars 9x16",
+      "prefix": "d04_frosted_ice_glass",
+      "size": 440836,
+      "mtime_ns": 1793468542000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d05_neo_brutalist_zine__01_guard_clauses_split_9x16.png",
+      "relative": "9x16_vertical/d05_neo_brutalist_zine__01_guard_clauses_split_9x16.png",
+      "role": "reference",
+      "title": "d05 neo brutalist zine  01 guard clauses split 9x16",
+      "prefix": "d05_neo_brutalist_zine",
+      "size": 34471,
+      "mtime_ns": 1793468542000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d05_neo_brutalist_zine__02_big_o_complexity_grid_9x16.png",
+      "relative": "9x16_vertical/d05_neo_brutalist_zine__02_big_o_complexity_grid_9x16.png",
+      "role": "reference",
+      "title": "d05 neo brutalist zine  02 big o complexity grid 9x16",
+      "prefix": "d05_neo_brutalist_zine",
+      "size": 29229,
+      "mtime_ns": 1793468544000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d05_neo_brutalist_zine__03_ship_fast_stamp_9x16.png",
+      "relative": "9x16_vertical/d05_neo_brutalist_zine__03_ship_fast_stamp_9x16.png",
+      "role": "reference",
+      "title": "d05 neo brutalist zine  03 ship fast stamp 9x16",
+      "prefix": "d05_neo_brutalist_zine",
+      "size": 26675,
+      "mtime_ns": 1793468544000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d06_cad_cyanotype_light__01_stack_vs_heap_memory_9x16.png",
+      "relative": "9x16_vertical/d06_cad_cyanotype_light__01_stack_vs_heap_memory_9x16.png",
+      "role": "reference",
+      "title": "d06 cad cyanotype light  01 stack vs heap memory 9x16",
+      "prefix": "d06_cad_cyanotype_light",
+      "size": 85663,
+      "mtime_ns": 1793468546000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d06_cad_cyanotype_light__02_docker_multistage_cutaway_9x16.png",
+      "relative": "9x16_vertical/d06_cad_cyanotype_light__02_docker_multistage_cutaway_9x16.png",
+      "role": "reference",
+      "title": "d06 cad cyanotype light  02 docker multistage cutaway 9x16",
+      "prefix": "d06_cad_cyanotype_light",
+      "size": 89058,
+      "mtime_ns": 1793468548000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d06_cad_cyanotype_light__03_git_rebase_dag_9x16.png",
+      "relative": "9x16_vertical/d06_cad_cyanotype_light__03_git_rebase_dag_9x16.png",
+      "role": "reference",
+      "title": "d06 cad cyanotype light  03 git rebase dag 9x16",
+      "prefix": "d06_cad_cyanotype_light",
+      "size": 87244,
+      "mtime_ns": 1793468548000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d07_emerald_quant_telemetry__01_token_cost_drop_curve_9x16.png",
+      "relative": "9x16_vertical/d07_emerald_quant_telemetry__01_token_cost_drop_curve_9x16.png",
+      "role": "reference",
+      "title": "d07 emerald quant telemetry  01 token cost drop curve 9x16",
+      "prefix": "d07_emerald_quant_telemetry",
+      "size": 66727,
+      "mtime_ns": 1793468550000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d07_emerald_quant_telemetry__02_postgres_index_explain_9x16.png",
+      "relative": "9x16_vertical/d07_emerald_quant_telemetry__02_postgres_index_explain_9x16.png",
+      "role": "reference",
+      "title": "d07 emerald quant telemetry  02 postgres index explain 9x16",
+      "prefix": "d07_emerald_quant_telemetry",
+      "size": 73008,
+      "mtime_ns": 1793468550000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d07_emerald_quant_telemetry__03_bundle_size_telemetry_9x16.png",
+      "relative": "9x16_vertical/d07_emerald_quant_telemetry__03_bundle_size_telemetry_9x16.png",
+      "role": "reference",
+      "title": "d07 emerald quant telemetry  03 bundle size telemetry 9x16",
+      "prefix": "d07_emerald_quant_telemetry",
+      "size": 54392,
+      "mtime_ns": 1793468552000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d08_swiss_kinetic_limestone__01_kent_beck_poster_9x16.png",
+      "relative": "9x16_vertical/d08_swiss_kinetic_limestone__01_kent_beck_poster_9x16.png",
+      "role": "reference",
+      "title": "d08 swiss kinetic limestone  01 kent beck poster 9x16",
+      "prefix": "d08_swiss_kinetic_limestone",
+      "size": 43551,
+      "mtime_ns": 1793468552000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d08_swiss_kinetic_limestone__02_compiler_3col_grid_9x16.png",
+      "relative": "9x16_vertical/d08_swiss_kinetic_limestone__02_compiler_3col_grid_9x16.png",
+      "role": "reference",
+      "title": "d08 swiss kinetic limestone  02 compiler 3col grid 9x16",
+      "prefix": "d08_swiss_kinetic_limestone",
+      "size": 22335,
+      "mtime_ns": 1793468554000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_9x16.png",
+      "relative": "9x16_vertical/d08_swiss_kinetic_limestone__03_rest_vs_grpc_split_9x16.png",
+      "role": "reference",
+      "title": "d08 swiss kinetic limestone  03 rest vs grpc split 9x16",
+      "prefix": "d08_swiss_kinetic_limestone",
+      "size": 22705,
+      "mtime_ns": 1793468554000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d09_macos_ide_indigo__01_code_dimming_spotlight_9x16.png",
+      "relative": "9x16_vertical/d09_macos_ide_indigo__01_code_dimming_spotlight_9x16.png",
+      "role": "reference",
+      "title": "d09 macos ide indigo  01 code dimming spotlight 9x16",
+      "prefix": "d09_macos_ide_indigo",
+      "size": 64850,
+      "mtime_ns": 1793468556000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d09_macos_ide_indigo__02_ai_agent_tool_loop_9x16.png",
+      "relative": "9x16_vertical/d09_macos_ide_indigo__02_ai_agent_tool_loop_9x16.png",
+      "role": "reference",
+      "title": "d09 macos ide indigo  02 ai agent tool loop 9x16",
+      "prefix": "d09_macos_ide_indigo",
+      "size": 31654,
+      "mtime_ns": 1793468556000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d09_macos_ide_indigo__03_project_folder_tree_9x16.png",
+      "relative": "9x16_vertical/d09_macos_ide_indigo__03_project_folder_tree_9x16.png",
+      "role": "reference",
+      "title": "d09 macos ide indigo  03 project folder tree 9x16",
+      "prefix": "d09_macos_ide_indigo",
+      "size": 44530,
+      "mtime_ns": 1793468558000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__01_ceramic_keycap_matrix_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__01_ceramic_keycap_matrix_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  01 ceramic keycap matrix 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 365665,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__02_optical_compiler_stack_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__02_optical_compiler_stack_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  02 optical compiler stack 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 390543,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__03_braun_bento_materials_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__03_braun_bento_materials_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  03 braun bento materials 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 582317,
+      "mtime_ns": 1793467262000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__04_cobalt_glass_topology_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__04_cobalt_glass_topology_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  04 cobalt glass topology 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 360298,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__05_emerald_vernier_caliper_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__05_emerald_vernier_caliper_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  05 emerald vernier caliper 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 410198,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__06_cad_wireframe_core_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__06_cad_wireframe_core_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  06 cad wireframe core 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 503570,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__07_white_gpu_worker_blades_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__07_white_gpu_worker_blades_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  07 white gpu worker blades 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 374018,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__08_mechanical_split_flap_200ok_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__08_mechanical_split_flap_200ok_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  08 mechanical split flap 200ok 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 391942,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__09_swiss_memory_monoliths_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__09_swiss_memory_monoliths_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  09 swiss memory monoliths 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 467789,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\9x16_vertical\\d10_tactile_3d__10_white_pcb_async_bus_9x16.jpg",
+      "relative": "9x16_vertical/d10_tactile_3d__10_white_pcb_async_bus_9x16.jpg",
+      "role": "reference",
+      "title": "d10 tactile 3d  10 white pcb async bus 9x16",
+      "prefix": "d10_tactile_3d",
+      "size": 519339,
+      "mtime_ns": 1793468264000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m01_braun_swiss_orange__odometer_caliper_16x9.mp4",
+      "relative": "motion_examples_mp4/m01_braun_swiss_orange__odometer_caliper_16x9.mp4",
+      "role": "motion_reference",
+      "title": "m01 braun swiss orange  odometer caliper 16x9",
+      "prefix": "m01_braun_swiss_orange",
+      "size": 713879,
+      "mtime_ns": 1793468448000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m01_braun_swiss_orange__odometer_caliper_9x16.mp4",
+      "relative": "motion_examples_mp4/m01_braun_swiss_orange__odometer_caliper_9x16.mp4",
+      "role": "motion_reference",
+      "title": "m01 braun swiss orange  odometer caliper 9x16",
+      "prefix": "m01_braun_swiss_orange",
+      "size": 711183,
+      "mtime_ns": 1793468448000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m02_vercel_blueprint__code_refactor_spotlight_16x9.mp4",
+      "relative": "motion_examples_mp4/m02_vercel_blueprint__code_refactor_spotlight_16x9.mp4",
+      "role": "motion_reference",
+      "title": "m02 vercel blueprint  code refactor spotlight 16x9",
+      "prefix": "m02_vercel_blueprint",
+      "size": 287363,
+      "mtime_ns": 1793468430000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m02_vercel_blueprint__code_refactor_spotlight_9x16.mp4",
+      "relative": "motion_examples_mp4/m02_vercel_blueprint__code_refactor_spotlight_9x16.mp4",
+      "role": "motion_reference",
+      "title": "m02 vercel blueprint  code refactor spotlight 9x16",
+      "prefix": "m02_vercel_blueprint",
+      "size": 310141,
+      "mtime_ns": 1793468432000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m03_frosted_ice_glass__system_packet_flow_16x9.mp4",
+      "relative": "motion_examples_mp4/m03_frosted_ice_glass__system_packet_flow_16x9.mp4",
+      "role": "motion_reference",
+      "title": "m03 frosted ice glass  system packet flow 16x9",
+      "prefix": "m03_frosted_ice_glass",
+      "size": 919050,
+      "mtime_ns": 1793468456000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m03_frosted_ice_glass__system_packet_flow_9x16.mp4",
+      "relative": "motion_examples_mp4/m03_frosted_ice_glass__system_packet_flow_9x16.mp4",
+      "role": "motion_reference",
+      "title": "m03 frosted ice glass  system packet flow 9x16",
+      "prefix": "m03_frosted_ice_glass",
+      "size": 960279,
+      "mtime_ns": 1793468456000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m04_neo_brutalist_zine__benchmark_race_16x9.mp4",
+      "relative": "motion_examples_mp4/m04_neo_brutalist_zine__benchmark_race_16x9.mp4",
+      "role": "motion_reference",
+      "title": "m04 neo brutalist zine  benchmark race 16x9",
+      "prefix": "m04_neo_brutalist_zine",
+      "size": 449361,
+      "mtime_ns": 1793468552000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m04_neo_brutalist_zine__benchmark_race_9x16.mp4",
+      "relative": "motion_examples_mp4/m04_neo_brutalist_zine__benchmark_race_9x16.mp4",
+      "role": "motion_reference",
+      "title": "m04 neo brutalist zine  benchmark race 9x16",
+      "prefix": "m04_neo_brutalist_zine",
+      "size": 429700,
+      "mtime_ns": 1793468552000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m05_warm_editorial_paper__attention_matrix_16x9.mp4",
+      "relative": "motion_examples_mp4/m05_warm_editorial_paper__attention_matrix_16x9.mp4",
+      "role": "motion_reference",
+      "title": "m05 warm editorial paper  attention matrix 16x9",
+      "prefix": "m05_warm_editorial_paper",
+      "size": 941075,
+      "mtime_ns": 1793468568000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m05_warm_editorial_paper__attention_matrix_9x16.mp4",
+      "relative": "motion_examples_mp4/m05_warm_editorial_paper__attention_matrix_9x16.mp4",
+      "role": "motion_reference",
+      "title": "m05 warm editorial paper  attention matrix 9x16",
+      "prefix": "m05_warm_editorial_paper",
+      "size": 900570,
+      "mtime_ns": 1793468566000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m06_swiss_kinetic_limestone__systems_hook_16x9.mp4",
+      "relative": "motion_examples_mp4/m06_swiss_kinetic_limestone__systems_hook_16x9.mp4",
+      "role": "motion_reference",
+      "title": "m06 swiss kinetic limestone  systems hook 16x9",
+      "prefix": "m06_swiss_kinetic_limestone",
+      "size": 206473,
+      "mtime_ns": 1793468570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\motion_examples_mp4\\m06_swiss_kinetic_limestone__systems_hook_9x16.mp4",
+      "relative": "motion_examples_mp4/m06_swiss_kinetic_limestone__systems_hook_9x16.mp4",
+      "role": "motion_reference",
+      "title": "m06 swiss kinetic limestone  systems hook 9x16",
+      "prefix": "m06_swiss_kinetic_limestone",
+      "size": 178095,
+      "mtime_ns": 1793468570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\code_typing_on_dark_monitor_closeup_horizontal_16x9.mp4",
+      "relative": "B rolls/code_typing_on_dark_monitor_closeup_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "code typing on dark monitor closeup horizontal 16x9",
+      "prefix": "code_typing_on_dark_monitor_closeup_horizontal_16x9.mp4",
+      "size": 1707972,
+      "mtime_ns": 1793720954000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\cpu_microchip_circuit_board_macro_horizontal_16x9.mp4",
+      "relative": "B rolls/cpu_microchip_circuit_board_macro_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "cpu microchip circuit board macro horizontal 16x9",
+      "prefix": "cpu_microchip_circuit_board_macro_horizontal_16x9.mp4",
+      "size": 26320127,
+      "mtime_ns": 1793720956000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\cybersecurity_hacker_hoodie_coding_dark_room_horizontal_16x9.mp4",
+      "relative": "B rolls/cybersecurity_hacker_hoodie_coding_dark_room_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "cybersecurity hacker hoodie coding dark room horizontal 16x9",
+      "prefix": "cybersecurity_hacker_hoodie_coding_dark_room_horizontal_16x9.mp4",
+      "size": 26910544,
+      "mtime_ns": 1793721170000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\datacenter_server_racks_glowing_corridor_horizontal_16x9.mp4",
+      "relative": "B rolls/datacenter_server_racks_glowing_corridor_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "datacenter server racks glowing corridor horizontal 16x9",
+      "prefix": "datacenter_server_racks_glowing_corridor_horizontal_16x9.mp4",
+      "size": 35083859,
+      "mtime_ns": 1793720970000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\glowing_fiber_optic_data_network_cables_horizontal_16x9.mp4",
+      "relative": "B rolls/glowing_fiber_optic_data_network_cables_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "glowing fiber optic data network cables horizontal 16x9",
+      "prefix": "glowing_fiber_optic_data_network_cables_horizontal_16x9.mp4",
+      "size": 91862851,
+      "mtime_ns": 1793721016000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\hands_scrolling_typing_on_smartphone_closeup_horizontal_16x9.mp4",
+      "relative": "B rolls/hands_scrolling_typing_on_smartphone_closeup_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "hands scrolling typing on smartphone closeup horizontal 16x9",
+      "prefix": "hands_scrolling_typing_on_smartphone_closeup_horizontal_16x9.mp4",
+      "size": 22239188,
+      "mtime_ns": 1793720990000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\hands_typing_computer_keyboard_closeup_horizontal_16x9.mp4",
+      "relative": "B rolls/hands_typing_computer_keyboard_closeup_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "hands typing computer keyboard closeup horizontal 16x9",
+      "prefix": "hands_typing_computer_keyboard_closeup_horizontal_16x9.mp4",
+      "size": 34987045,
+      "mtime_ns": 1793720980000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\high_voltage_electricity_power_grid_towers_horizontal_16x9.mp4",
+      "relative": "B rolls/high_voltage_electricity_power_grid_towers_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "high voltage electricity power grid towers horizontal 16x9",
+      "prefix": "high_voltage_electricity_power_grid_towers_horizontal_16x9.mp4",
+      "size": 16112988,
+      "mtime_ns": 1793721298000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\humanoid_ai_robot_typing_at_computer_lab_horizontal_16x9.mp4",
+      "relative": "B rolls/humanoid_ai_robot_typing_at_computer_lab_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "humanoid ai robot typing at computer lab horizontal 16x9",
+      "prefix": "humanoid_ai_robot_typing_at_computer_lab_horizontal_16x9.mp4",
+      "size": 24165017,
+      "mtime_ns": 1793720976000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\pc_motherboard_ram_slots_hardware_slider_closeup_horizontal_16x9.mp4",
+      "relative": "B rolls/pc_motherboard_ram_slots_hardware_slider_closeup_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "pc motherboard ram slots hardware slider closeup horizontal 16x9",
+      "prefix": "pc_motherboard_ram_slots_hardware_slider_closeup_horizontal_16x9.mp4",
+      "size": 28530019,
+      "mtime_ns": 1793721322000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\planet_earth_rotating_in_space_from_orbit_horizontal_16x9.mp4",
+      "relative": "B rolls/planet_earth_rotating_in_space_from_orbit_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "planet earth rotating in space from orbit horizontal 16x9",
+      "prefix": "planet_earth_rotating_in_space_from_orbit_horizontal_16x9.mp4",
+      "size": 21656905,
+      "mtime_ns": 1793721318000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\scrolling_programming_code_data_screen_horizontal_16x9.mp4",
+      "relative": "B rolls/scrolling_programming_code_data_screen_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "scrolling programming code data screen horizontal 16x9",
+      "prefix": "scrolling_programming_code_data_screen_horizontal_16x9.mp4",
+      "size": 10255031,
+      "mtime_ns": 1793720972000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\server_rack_ethernet_network_cables_blinking_leds_horizontal_16x9.mp4",
+      "relative": "B rolls/server_rack_ethernet_network_cables_blinking_leds_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "server rack ethernet network cables blinking leds horizontal 16x9",
+      "prefix": "server_rack_ethernet_network_cables_blinking_leds_horizontal_16x9.mp4",
+      "size": 55687946,
+      "mtime_ns": 1793721326000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\software_developer_coding_multi_monitor_desk_horizontal_16x9.mp4",
+      "relative": "B rolls/software_developer_coding_multi_monitor_desk_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "software developer coding multi monitor desk horizontal 16x9",
+      "prefix": "software_developer_coding_multi_monitor_desk_horizontal_16x9.mp4",
+      "size": 40949210,
+      "mtime_ns": 1793721326000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\stock_market_candlestick_trading_chart_screen_horizontal_16x9.mp4",
+      "relative": "B rolls/stock_market_candlestick_trading_chart_screen_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "stock market candlestick trading chart screen horizontal 16x9",
+      "prefix": "stock_market_candlestick_trading_chart_screen_horizontal_16x9.mp4",
+      "size": 37648731,
+      "mtime_ns": 1793721004000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\stressed_frustrated_developer_at_laptop_desk_horizontal_16x9.mp4",
+      "relative": "B rolls/stressed_frustrated_developer_at_laptop_desk_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "stressed frustrated developer at laptop desk horizontal 16x9",
+      "prefix": "stressed_frustrated_developer_at_laptop_desk_horizontal_16x9.mp4",
+      "size": 10770032,
+      "mtime_ns": 1793721294000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\tech_team_collaborating_in_modern_startup_office_horizontal_16x9.mp4",
+      "relative": "B rolls/tech_team_collaborating_in_modern_startup_office_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "tech team collaborating in modern startup office horizontal 16x9",
+      "prefix": "tech_team_collaborating_in_modern_startup_office_horizontal_16x9.mp4",
+      "size": 41811383,
+      "mtime_ns": 1793721326000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\B rolls\\us_hundred_dollar_cash_bills_falling_closeup_horizontal_16x9.mp4",
+      "relative": "B rolls/us_hundred_dollar_cash_bills_falling_closeup_horizontal_16x9.mp4",
+      "role": "broll",
+      "title": "us hundred dollar cash bills falling closeup horizontal 16x9",
+      "prefix": "us_hundred_dollar_cash_bills_falling_closeup_horizontal_16x9.mp4",
+      "size": 22676242,
+      "mtime_ns": 1793720980000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c01_transitions__01_silk_air_whoosh_fast.wav",
+      "relative": "sound_effects/c01_transitions__01_silk_air_whoosh_fast.wav",
+      "role": "sound_effect",
+      "title": "c01 transitions  01 silk air whoosh fast",
+      "prefix": "c01_transitions",
+      "size": 65324,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c01_transitions__02_warm_paper_glide.wav",
+      "relative": "sound_effects/c01_transitions__02_warm_paper_glide.wav",
+      "role": "sound_effect",
+      "title": "c01 transitions  02 warm paper glide",
+      "prefix": "c01_transitions",
+      "size": 88364,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c01_transitions__03_frosted_glass_shimmer_swipe.wav",
+      "relative": "sound_effects/c01_transitions__03_frosted_glass_shimmer_swipe.wav",
+      "role": "sound_effect",
+      "title": "c01 transitions  03 frosted glass shimmer swipe",
+      "prefix": "c01_transitions",
+      "size": 103724,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c01_transitions__04_clean_whip_cut.wav",
+      "relative": "sound_effects/c01_transitions__04_clean_whip_cut.wav",
+      "role": "sound_effect",
+      "title": "c01 transitions  04 clean whip cut",
+      "prefix": "c01_transitions",
+      "size": 44204,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c02_tactile_clicks__01_ceramic_keycap_thock.wav",
+      "relative": "sound_effects/c02_tactile_clicks__01_ceramic_keycap_thock.wav",
+      "role": "sound_effect",
+      "title": "c02 tactile clicks  01 ceramic keycap thock",
+      "prefix": "c02_tactile_clicks",
+      "size": 28844,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c02_tactile_clicks__02_braun_rotary_detent.wav",
+      "relative": "sound_effects/c02_tactile_clicks__02_braun_rotary_detent.wav",
+      "role": "sound_effect",
+      "title": "c02 tactile clicks  02 braun rotary detent",
+      "prefix": "c02_tactile_clicks",
+      "size": 21164,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c02_tactile_clicks__03_split_flap_double_clack.wav",
+      "relative": "sound_effects/c02_tactile_clicks__03_split_flap_double_clack.wav",
+      "role": "sound_effect",
+      "title": "c02 tactile clicks  03 split flap double clack",
+      "prefix": "c02_tactile_clicks",
+      "size": 46124,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c02_tactile_clicks__04_camera_shutter_snap.wav",
+      "relative": "sound_effects/c02_tactile_clicks__04_camera_shutter_snap.wav",
+      "role": "sound_effect",
+      "title": "c02 tactile clicks  04 camera shutter snap",
+      "prefix": "c02_tactile_clicks",
+      "size": 34604,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c03_ui_pops__01_soft_wooden_pop.wav",
+      "relative": "sound_effects/c03_ui_pops__01_soft_wooden_pop.wav",
+      "role": "sound_effect",
+      "title": "c03 ui pops  01 soft wooden pop",
+      "prefix": "c03_ui_pops",
+      "size": 30764,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c03_ui_pops__02_water_droplet_blip.wav",
+      "relative": "sound_effects/c03_ui_pops__02_water_droplet_blip.wav",
+      "role": "sound_effect",
+      "title": "c03 ui pops  02 water droplet blip",
+      "prefix": "c03_ui_pops",
+      "size": 36524,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c03_ui_pops__03_double_bubble_stagger.wav",
+      "relative": "sound_effects/c03_ui_pops__03_double_bubble_stagger.wav",
+      "role": "sound_effect",
+      "title": "c03 ui pops  03 double bubble stagger",
+      "prefix": "c03_ui_pops",
+      "size": 53804,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c03_ui_pops__04_brutalist_sticker_stamp.wav",
+      "relative": "sound_effects/c03_ui_pops__04_brutalist_sticker_stamp.wav",
+      "role": "sound_effect",
+      "title": "c03 ui pops  04 brutalist sticker stamp",
+      "prefix": "c03_ui_pops",
+      "size": 44204,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c04_data_ticks__01_precision_odometer_roll.wav",
+      "relative": "sound_effects/c04_data_ticks__01_precision_odometer_roll.wav",
+      "role": "sound_effect",
+      "title": "c04 data ticks  01 precision odometer roll",
+      "prefix": "c04_data_ticks",
+      "size": 169004,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c04_data_ticks__02_velvet_chart_riser_ticks.wav",
+      "relative": "sound_effects/c04_data_ticks__02_velvet_chart_riser_ticks.wav",
+      "role": "sound_effect",
+      "title": "c04 data ticks  02 velvet chart riser ticks",
+      "prefix": "c04_data_ticks",
+      "size": 142124,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c04_data_ticks__03_code_spotlight_glide.wav",
+      "relative": "sound_effects/c04_data_ticks__03_code_spotlight_glide.wav",
+      "role": "sound_effect",
+      "title": "c04 data ticks  03 code spotlight glide",
+      "prefix": "c04_data_ticks",
+      "size": 76844,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c04_data_ticks__04_terminal_burst_type.wav",
+      "relative": "sound_effects/c04_data_ticks__04_terminal_burst_type.wav",
+      "role": "sound_effect",
+      "title": "c04 data ticks  04 terminal burst type",
+      "prefix": "c04_data_ticks",
+      "size": 130604,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c05_payoff_chimes__01_warm_glass_fifth.wav",
+      "relative": "sound_effects/c05_payoff_chimes__01_warm_glass_fifth.wav",
+      "role": "sound_effect",
+      "title": "c05 payoff chimes  01 warm glass fifth",
+      "prefix": "c05_payoff_chimes",
+      "size": 184364,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c05_payoff_chimes__02_teenage_eng_synth_confirm.wav",
+      "relative": "sound_effects/c05_payoff_chimes__02_teenage_eng_synth_confirm.wav",
+      "role": "sound_effect",
+      "title": "c05 payoff chimes  02 teenage eng synth confirm",
+      "prefix": "c05_payoff_chimes",
+      "size": 130604,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c05_payoff_chimes__03_emerald_success_spark.wav",
+      "relative": "sound_effects/c05_payoff_chimes__03_emerald_success_spark.wav",
+      "role": "sound_effect",
+      "title": "c05 payoff chimes  03 emerald success spark",
+      "prefix": "c05_payoff_chimes",
+      "size": 157484,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c05_payoff_chimes__04_minimal_bell_ping.wav",
+      "relative": "sound_effects/c05_payoff_chimes__04_minimal_bell_ping.wav",
+      "role": "sound_effect",
+      "title": "c05 payoff chimes  04 minimal bell ping",
+      "prefix": "c05_payoff_chimes",
+      "size": 211244,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c06_subtle_impacts__01_clean_keynote_sub_hit.wav",
+      "relative": "sound_effects/c06_subtle_impacts__01_clean_keynote_sub_hit.wav",
+      "role": "sound_effect",
+      "title": "c06 subtle impacts  01 clean keynote sub hit",
+      "prefix": "c06_subtle_impacts",
+      "size": 163244,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c06_subtle_impacts__02_airy_harmonic_riser.wav",
+      "relative": "sound_effects/c06_subtle_impacts__02_airy_harmonic_riser.wav",
+      "role": "sound_effect",
+      "title": "c06 subtle impacts  02 airy harmonic riser",
+      "prefix": "c06_subtle_impacts",
+      "size": 230444,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c06_subtle_impacts__03_soft_analog_error_buzz.wav",
+      "relative": "sound_effects/c06_subtle_impacts__03_soft_analog_error_buzz.wav",
+      "role": "sound_effect",
+      "title": "c06 subtle impacts  03 soft analog error buzz",
+      "prefix": "c06_subtle_impacts",
+      "size": 73004,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\sound_effects\\c06_subtle_impacts__04_warm_editorial_chord_swell.wav",
+      "relative": "sound_effects/c06_subtle_impacts__04_warm_editorial_chord_swell.wav",
+      "role": "sound_effect",
+      "title": "c06 subtle impacts  04 warm editorial chord swell",
+      "prefix": "c06_subtle_impacts",
+      "size": 288044,
+      "mtime_ns": 1793469570000000000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\android.svg",
+      "relative": "topic-icons/android.svg",
+      "role": "logo",
+      "title": "android",
+      "prefix": "android.svg",
+      "size": 1084,
+      "mtime_ns": 1797600308358562100
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\apple.svg",
+      "relative": "topic-icons/apple.svg",
+      "role": "logo",
+      "title": "apple",
+      "prefix": "apple.svg",
+      "size": 650,
+      "mtime_ns": 1797600308417454700
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\blender.svg",
+      "relative": "topic-icons/blender.svg",
+      "role": "logo",
+      "title": "blender",
+      "prefix": "blender.svg",
+      "size": 1294,
+      "mtime_ns": 1797600308379581700
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\dart.svg",
+      "relative": "topic-icons/dart.svg",
+      "role": "logo",
+      "title": "dart",
+      "prefix": "dart.svg",
+      "size": 506,
+      "mtime_ns": 1797600308358562100
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\docker.svg",
+      "relative": "topic-icons/docker.svg",
+      "role": "logo",
+      "title": "docker",
+      "prefix": "docker.svg",
+      "size": 1765,
+      "mtime_ns": 1797600308793869000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\flutter.svg",
+      "relative": "topic-icons/flutter.svg",
+      "role": "logo",
+      "title": "flutter",
+      "prefix": "flutter.svg",
+      "size": 9431,
+      "mtime_ns": 1797600308734737700
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\github.svg",
+      "relative": "topic-icons/github.svg",
+      "role": "logo",
+      "title": "github",
+      "prefix": "github.svg",
+      "size": 822,
+      "mtime_ns": 1797600308809960000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\google.svg",
+      "relative": "topic-icons/google.svg",
+      "role": "logo",
+      "title": "google",
+      "prefix": "google.svg",
+      "size": 457,
+      "mtime_ns": 1797600308809960000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\html5.svg",
+      "relative": "topic-icons/html5.svg",
+      "role": "logo",
+      "title": "html5",
+      "prefix": "html5.svg",
+      "size": 327,
+      "mtime_ns": 1797600309142123000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\javascript.svg",
+      "relative": "topic-icons/javascript.svg",
+      "role": "logo",
+      "title": "javascript",
+      "prefix": "javascript.svg",
+      "size": 974,
+      "mtime_ns": 1797600309184602400
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\kubernetes.svg",
+      "relative": "topic-icons/kubernetes.svg",
+      "role": "logo",
+      "title": "kubernetes",
+      "prefix": "kubernetes.svg",
+      "size": 3565,
+      "mtime_ns": 1797600309243499600
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\linux.svg",
+      "relative": "topic-icons/linux.svg",
+      "role": "logo",
+      "title": "linux",
+      "prefix": "linux.svg",
+      "size": 5463,
+      "mtime_ns": 1797600309205621000
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\nubank.svg",
+      "relative": "topic-icons/nubank.svg",
+      "role": "logo",
+      "title": "nubank",
+      "prefix": "nubank.svg",
+      "size": 1043,
+      "mtime_ns": 1797600309517970300
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\python.svg",
+      "relative": "topic-icons/python.svg",
+      "role": "logo",
+      "title": "python",
+      "prefix": "python.svg",
+      "size": 1518,
+      "mtime_ns": 1797600309592717500
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\react.svg",
+      "relative": "topic-icons/react.svg",
+      "role": "logo",
+      "title": "react",
+      "prefix": "react.svg",
+      "size": 2926,
+      "mtime_ns": 1797600309635233500
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\rust.svg",
+      "relative": "topic-icons/rust.svg",
+      "role": "logo",
+      "title": "rust",
+      "prefix": "rust.svg",
+      "size": 4244,
+      "mtime_ns": 1797600309909761800
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\toyota.svg",
+      "relative": "topic-icons/toyota.svg",
+      "role": "logo",
+      "title": "toyota",
+      "prefix": "toyota.svg",
+      "size": 974,
+      "mtime_ns": 1797600309968125400
+    },
+    {
+      "path": "D:\\Github\\TechMotion Studio V2\\assets\\topic-icons\\windows.png",
+      "relative": "topic-icons/windows.png",
+      "role": "logo",
+      "title": "windows",
+      "prefix": "windows.png",
+      "size": 6544,
+      "mtime_ns": 1797602668741750300
+    }
+  ],
+  "role_counts": {
+    "reference": 74,
+    "motion_reference": 12,
+    "broll": 18,
+    "sound_effect": 24,
+    "logo": 18
+  },
+  "style_counts": {
+    "d01_braun_swiss_orange": 6,
+    "d02_vercel_blueprint_cobalt": 6,
+    "d03_warm_editorial_paper": 6,
+    "d04_frosted_ice_glass": 6,
+    "d05_neo_brutalist_zine": 6,
+    "d06_cad_cyanotype_light": 6,
+    "d07_emerald_quant_telemetry": 6,
+    "d08_swiss_kinetic_limestone": 6,
+    "d09_macos_ide_indigo": 6,
+    "d10_tactile_3d": 20
+  },
+  "dominant_style": "d10_tactile_3d",
+  "surviving_recipes": {
+    "d01_braun_swiss_orange": {
+      "name": "Braun / Teenage Engineering Industrial Lab",
+      "vibe": "Matte alabaster hardware studio, multi-tier millimeter graph lines, minimal white ceramic cards, International Orange laser indicator.",
+      "palette": {
+        "canvas_bg": "#F3F4F7",
+        "card_surface": "#FFFFFF",
+        "grid_major": "rgba(17, 21, 28, 0.065)",
+        "grid_minor": "rgba(17, 21, 28, 0.025)",
+        "text_primary": "#11151C",
+        "text_secondary": "#646B78",
+        "accent_primary": "#FF5500"
+      },
+      "grid_spec": "96px major / 24px minor square engineering grid",
+      "fonts": {
+        "display": "Inter (800, tracking -0.055em)",
+        "code": "JetBrains Mono (600)",
+        "sublabel": "IBM Plex Mono (600, uppercase, tracking 0.16em)"
+      },
+      "card_shadow_css": "0 24px 60px rgba(17, 21, 28, 0.06)"
+    },
+    "d02_vercel_blueprint_cobalt": {
+      "name": "Vercel / Geist Architectural Blueprint",
+      "vibe": "Crisp white architectural paper, 72px grid with intersection dots, borderless-header white diff & node cards, Electric Cobalt & Emerald.",
+      "palette": {
+        "canvas_bg": "#FAFAFA",
+        "card_surface": "#FFFFFF",
+        "grid_line": "rgba(9, 9, 11, 0.04)",
+        "intersection_dot": "#C8C8D0",
+        "text_primary": "#09090B",
+        "text_secondary": "#71717A",
+        "accent_primary": "#0055FF",
+        "accent_positive": "#059669"
+      },
+      "grid_spec": "72px architectural hairlines + 1.6px intersection dots",
+      "fonts": {
+        "display": "Inter (800, tracking -0.05em)",
+        "code": "JetBrains Mono (500, 600)"
+      },
+      "card_shadow_css": "0 28px 64px rgba(9, 9, 11, 0.07)"
+    },
+    "d03_warm_editorial_paper": {
+      "name": "Warm Archival Editorial Paper",
+      "vibe": "Warm cream drafting vellum, sculptural Instrument Serif headlines with italic emphasis, minimal code/proportion cards, Terracotta accent.",
+      "palette": {
+        "canvas_bg": "#FBF8F3",
+        "card_surface": "#FFFDF9",
+        "grid_line": "rgba(28, 25, 23, 0.055)",
+        "text_primary": "#1C1917",
+        "text_secondary": "#78716C",
+        "accent_primary": "#D94E28"
+      },
+      "grid_spec": "64px warm sandstone drafting grid",
+      "fonts": {
+        "display": "Instrument Serif (400 regular + italic)",
+        "code": "JetBrains Mono (500, 600)",
+        "sublabel": "IBM Plex Mono (500, uppercase, tracking 0.14em)"
+      },
+      "card_shadow_css": "0 24px 54px rgba(28, 25, 23, 0.05)"
+    },
+    "d04_frosted_ice_glass": {
+      "name": "Frosted Optical Ice Glass",
+      "vibe": "Cool ice-porcelain gradient with 48px millimeter grid, translucent frosted white glass cards with 2px pure white specular borders.",
+      "palette": {
+        "canvas_bg": "radial-gradient(circle at 50% 25%, #F8FBFF 0%, #EAF1F8 100%)",
+        "card_surface": "rgba(255, 255, 255, 0.72) with backdrop-filter: blur(24px)",
+        "card_border": "2px solid #FFFFFF",
+        "text_primary": "#0F172A",
+        "text_secondary": "#64748B",
+        "accent_primary": "#FF5A1F",
+        "accent_secondary": "#0284C7"
+      },
+      "grid_spec": "48px slate millimeter grid",
+      "fonts": {
+        "display": "Plus Jakarta Sans (800, tracking -0.045em)",
+        "sublabel": "Plus Jakarta Sans (700, uppercase, tracking 0.14em)"
+      }
+    },
+    "d05_neo_brutalist_zine": {
+      "name": "Minimal Neo-Brutalist Developer Zine",
+      "vibe": "Punchy high-retention coding hooks: off-white dot-grid paper, bold 3.5px solid black borders, hard 10px offset shadows, vibrant acid-yellow & mint cards.",
+      "palette": {
+        "canvas_bg": "#F7F7F2",
+        "ink_border": "#111111",
+        "accent_yellow": "#FFE600",
+        "accent_mint": "#A7F3D0",
+        "accent_emerald": "#059669"
+      },
+      "grid_spec": "36px warm grey dot-matrix (#BDBDB2)",
+      "fonts": {
+        "display": "Space Grotesk (700, tracking -0.04em)",
+        "code": "JetBrains Mono (700)"
+      },
+      "card_shadow_css": "10px 10px 0px #111111 (border: 3.5px solid #111111)"
+    },
+    "d06_cad_cyanotype_light": {
+      "name": "Clean Light CAD Whiteprint Schematic",
+      "vibe": "Borderless pale-cyan millimeter schematic grid with clean geometric pointer, Docker size cutaway, and linear Git DAG diagrams (no outer border or stamps).",
+      "palette": {
+        "canvas_bg": "#F3F8FC",
+        "card_surface": "#FFFFFF",
+        "grid_major": "rgba(2, 132, 199, 0.11)",
+        "grid_minor": "rgba(2, 132, 199, 0.04)",
+        "text_primary": "#0C2338",
+        "accent_primary": "#0284C7",
+        "accent_secondary": "#F59E0B"
+      },
+      "grid_spec": "80px major / 16px minor cyan schematic grid (full-bleed, zero border clutter)",
+      "fonts": {
+        "display": "Space Grotesk (700)",
+        "sublabel": "IBM Plex Mono (600, uppercase)"
+      }
+    },
+    "d07_emerald_quant_telemetry": {
+      "name": "Clean Quant / Benchmark Telemetry Light",
+      "vibe": "Crisp pearl-slate coordinate grid with single-metric emerald smooth curves, minimal 2-bar latency comparisons, and clean radial footprint gauges.",
+      "palette": {
+        "canvas_bg": "#F8FAFC",
+        "card_surface": "#FFFFFF",
+        "grid_major": "rgba(15, 23, 42, 0.055)",
+        "text_primary": "#0F172A",
+        "text_secondary": "#64748B",
+        "accent_primary": "#059669"
+      },
+      "grid_spec": "64px cool-slate telemetry grid",
+      "fonts": {
+        "display": "Inter (800, tracking -0.055em)",
+        "sublabel": "JetBrains Mono (600, uppercase)"
+      }
+    },
+    "d08_swiss_kinetic_limestone": {
+      "name": "International Swiss Modular Limestone",
+      "vibe": "Gallery limestone 120px grid with bold grotesque typography, 3-part architectural pillars, and surgical Crimson Red focal accents.",
+      "palette": {
+        "canvas_bg": "#F2F2EE",
+        "surface_contrast": "#FFFFFF",
+        "grid_line": "rgba(17, 17, 17, 0.075)",
+        "text_primary": "#111111",
+        "text_muted": "#A3A39E",
+        "accent_primary": "#E62E2D"
+      },
+      "grid_spec": "120px Swiss modular grid",
+      "fonts": {
+        "display": "Inter (800, 900, tracking -0.05em)",
+        "sublabel": "IBM Plex Mono (600)"
+      }
+    },
+    "d09_macos_ide_indigo": {
+      "name": "Minimal Light Code Spotlight & Indigo Dot-Matrix",
+      "vibe": "Soft indigo dot-matrix canvas with borderless white floating code cards, blurred/dimmed surrounding context lines (0.22 opacity), and crisp Indigo active focus.",
+      "palette": {
+        "canvas_bg": "#F4F5FB",
+        "card_surface": "#FFFFFF",
+        "dot_matrix": "#C7CEEA",
+        "text_primary": "#1E1B4B",
+        "accent_primary": "#4F46E5"
+      },
+      "grid_spec": "32px soft indigo dot-matrix",
+      "fonts": {
+        "display": "Inter (800)",
+        "code": "JetBrains Mono (600)"
+      }
+    },
+    "d10_tactile_3d": {
+      "name": "Photorealistic Tactile 3D Studio Keynote Hardware",
+      "vibe": "Ultra-minimal 3D physical metaphors on light architectural grids: ceramic keycaps, frosted optical compiler layers, cobalt glass nodes, brushed aluminum vernier calipers, white GPU blades, mechanical split-flaps, and luminous white PCBs paired with a single bold metric.",
+      "usage_note": "Use for high-production hook frames, metric payoffs, or B-roll metaphors with zero extra badges or HUD clutter."
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "android": {
+    "file": "android.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/android.svg",
+    "sha256": "ff571c5e21163f07dd7176d4670411344f55409d36eb6346b402210ad7c02c4b",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "apple": {
+    "file": "apple.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/apple.svg",
+    "sha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "blender": {
+    "file": "blender.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/blender.svg",
+    "sha256": "ec86e2c9cf9fc25f5c8d3bf2e8d201c0dce6683137f37a1e61f992da6566bff5",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "dart": {
+    "file": "dart.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/dart.svg",
+    "sha256": "e02868488ff4ac8e8b22440c6b021e6539f9df21271e0ffb8a7bf92ada0126bb",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "docker": {
+    "file": "docker.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/docker.svg",
+    "sha256": "65571291c261ef869c31540a38f3ca0f0ee3bb73f179c172211c8860f19a6359",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "flutter": {
+    "file": "flutter.svg",
+    "url": "https://flutter.dev/assets/icon_flutter.817b4a56b047d0d36b338dd9ffd44dbd.svg",
+    "sha256": "147e0e0ed83205719f0614c5133595f4b68e198ca6e2931bf4b65383a15f37d5",
+    "license": "Flutter brand artwork; Google trademark terms",
+    "source": "https://flutter.dev/brand",
+    "revision": null
+  },
+  "github": {
+    "file": "github.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/github.svg",
+    "sha256": "3bf8cceead820aec50d4ee825a3fd02c5a1cd6665cc9cf4cbf3d9c8861a204bb",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "google": {
+    "file": "google.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/google.svg",
+    "sha256": "d8cf9fb2d5e234e03254f1d6400d8cc8160c309b010d031a64f37084b5a21d01",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "html5": {
+    "file": "html5.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/html5.svg",
+    "sha256": "dfd65fdd7e4f997c6b163e48793de5ad18c4c99e191807a61752ea702f123d1d",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "javascript": {
+    "file": "javascript.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/javascript.svg",
+    "sha256": "c9be35a7a861ebe80ae4ee706d05004b99ee59fc63db69da6dcc10776718434b",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "kubernetes": {
+    "file": "kubernetes.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/kubernetes.svg",
+    "sha256": "ceee2f4e87fa1533600672190c156194039f744fa9b5da10e83f002178e84b47",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "linux": {
+    "file": "linux.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/linux.svg",
+    "sha256": "7e55f2779ae11a83c9dad2d0414a65d8ca7867d0716ce58bfe41ed299ae1447f",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "nubank": {
+    "file": "nubank.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/nubank.svg",
+    "sha256": "f763a0e063826127d1c72a476edc8b4faa6b8f1b1047042a23a567490181fd37",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "python": {
+    "file": "python.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/python.svg",
+    "sha256": "ad9468e1c4903f73ae7eebfbe980f0f727a10db695be3d914e7d8bd25356a862",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "react": {
+    "file": "react.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/react.svg",
+    "sha256": "ab9136a1a4a8be72ac6743e1bdd1912d878bd68d57787ea7a6c6838e3b23c01c",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "rust": {
+    "file": "rust.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/rust.svg",
+    "sha256": "95a291d8887610d103704adcc5c5f2cbfa4c80a96f8e72b00531d5691beb67a8",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "toyota": {
+    "file": "toyota.svg",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.3.0/icons/toyota.svg",
+    "sha256": "70a20e8335255cff3311314636ab15dbc0c5941a52d1ae5ea3471e85f40e7507",
+    "license": "Simple Icons CC0; underlying trademarks remain with their owners",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "revision": "16.3.0"
+  },
+  "windows": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Windows_logo_-_2021.svg/1920px-Windows_logo_-_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "File:Windows logo - 2021.svg",
+    "creator": "OAOV",
+    "license": "public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Windows_logo_-_2021.svg",
+    "kind": "image",
+    "score": 2,
+    "file": "windows.png",
+    "sha256": "f5e51b378fc62ef49ba9fa3a6cf160149bef79ed9fbfb2679807363473fddb14"
+  }
+}
